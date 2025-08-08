@@ -18,7 +18,7 @@ const App = () => {
     }),
     React.createElement(Pizza, {
       name: "Americano Pizza",
-      description: "French fries on your Pizza???",
+      description: "French fries on your Pizza?",
     }),
     React.createElement(Pizza, {
       name: "Hawiian Pizza",
