@@ -1,4 +1,4 @@
-import React from "react"; // vite will take care of pluggin in react now instead of valilla scripts in html
+// import React from "react"; // vite will take care of pluggin in react now instead of valilla scripts in html
 import { createRoot } from "react-dom/client";
 import Order from "./Order";
 
